@@ -340,5 +340,14 @@
     "categories": ["AI"],
     "publishedDate": "2026-11-20",
     "presenter": "Viktor Mikalacz, Bertalan Lacza"
+  },
+  {
+    "id": "KjkDy6PhZ9I",
+    "youtubeId": "KjkDy6PhZ9I",
+    "title": "Why Borrowed Identity Is the Top Risk for Low-Code and AI Agents",
+    "description": "Explore why borrowed identity is a critical risk factor for low-code platforms and AI agents, and discover strategies to mitigate these emerging security threats.",
+    "categories": ["AI"],
+    "publishedDate": "2026-12-16",
+    "presenter": "Keval Prabhudesai"
   }
 ]
